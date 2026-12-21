@@ -1,0 +1,14 @@
+{
+  "n2_best_r": 8.0,
+  "n2_ratio_best": 1.0947,
+  "n2_ratio_r16": 1.1152,
+  "n3_best_r": 16.0,
+  "n3_ratio_best": 1.0823,
+  "n3_ratio_r16": 1.0823,
+  "n4_best_r": 16.0,
+  "n4_ratio_best": 1.0682,
+  "n4_ratio_r16": 1.0682,
+  "converged_share": 0.9774,
+  "max_ros_violation": 0.002419,
+  "markets_per_n": 40
+}
